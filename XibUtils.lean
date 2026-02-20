@@ -12,4 +12,4 @@ macro_rules
 
 syntax "get " ident+ "from" ident : tactic
 macro_rules
-  | `(tactic| get $a:ident* from $b:ident) => `(tactic| have ⟨$a,*⟩ := $b)
+  | `(tactic| get $a:ident* from $b:ident) => `(tactic| have ⟨$a,*⟩ := $b; clear $b)
